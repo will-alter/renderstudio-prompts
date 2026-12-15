@@ -52,5 +52,8 @@
     "D": "Elevated and overhead views emphasizing architecture, landscape and surrounding site relationships.",
     "p202612150000000000000004": "Hill Country landscapes blending native grasses, mature live oaks and naturalistic planting with existing limestone formations and terrain.",
     "p202612150000000000000005": "Misty post-rain atmosphere with overcast skies, damp surfaces, shallow puddles and warm interior illumination against cool gray surroundings."
+  },
+  "thumbnails": {
+    "p202612150000000000000005": "thumbnails/mist.webp"
   }
 }
