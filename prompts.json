@@ -54,11 +54,11 @@
     "p202612150000000000000005": "Misty post-rain atmosphere with overcast skies, damp surfaces, shallow puddles and warm interior illumination against cool gray surroundings."
   },
   "thumbnails": {
-    "p202612150000000000000005": "thumbnails/mist.webp",
-    "p202612150000000000000001": "thumbnails/dusk.webp",
-    "p202612150000000000000003": "thumbnails/woodland-garden.webp",
-    "p202612150000000000000002": "thumbnails/autumn-overcast.webp",
-    "p202612150000000000000004": "thumbnails/hill-country.webp",
-    "C": "thumbnails/exterior-editorial.webp"
+    "p202612150000000000000005": "thumbnails/t05.webp",
+    "p202612150000000000000001": "thumbnails/t02.webp",
+    "p202612150000000000000003": "thumbnails/t06.webp",
+    "p202612150000000000000002": "thumbnails/t01.webp",
+    "p202612150000000000000004": "thumbnails/t04.webp",
+    "C": "thumbnails/t03.webp"
   }
 }
