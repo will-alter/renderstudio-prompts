@@ -138,5 +138,32 @@
     "p202612170000000000000001": "thumbnails/t16.webp",
     "p202612190000000000000001": "thumbnails/t17.webp",
     "p202612200000000000000001": "thumbnails/t18.webp"
+  },
+  "builder_labels": {
+    "p202612150000000000000002": {
+      "landscape": "Autumn",
+      "lighting": "Overcast"
+    },
+    "p202612150000000000000001": {
+      "lighting": "Blue hour"
+    },
+    "p202612190000000000000001": {
+      "lighting": "Blue hour — warm horizon"
+    },
+    "p202612180000000000000003": {
+      "lighting": "Early morning"
+    },
+    "p202612180000000000000004": {
+      "lighting": "Humid morning"
+    },
+    "p202612180000000000000002": {
+      "lighting": "Passing storm"
+    },
+    "p202612180000000000000001": {
+      "lighting": "Rose twilight"
+    },
+    "p202612200000000000000001": {
+      "lighting": "Winter — Low Sun"
+    }
   }
 }
